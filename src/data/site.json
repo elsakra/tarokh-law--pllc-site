@@ -1,0 +1,88 @@
+{
+  "company": {
+    "name": "Tarokh Law, PLLC",
+    "tagline": "Experienced Advice. Passionate Advocacy. Creative Solutions.",
+    "description": "Tarokh Law, PLLC is a full-service law firm based out of Tampa, Florida. The Firm provides legal and consulting services throughout the Sunshine and Palmetto States. The Firm's founder, Jason M. Tarokh, launched his career in 2004 as a prosecutor, and has since represented and advised large companies, small businesses, banks, lenders, loan servicers, and individuals.",
+    "phone": "813-922-5510",
+    "email": "jason@tarokhlaw.com",
+    "address": "PO Box 10827, Tampa, FL 33679",
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108152/auto-site-builder/Tarokh%20Law%2C%20PLLC/image_0.jpg",
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Experienced Advice. Passionate Advocacy. Creative Solutions.",
+    "subheadline": "Full-service law firm providing legal and consulting services throughout Florida and South Carolina",
+    "cta": {
+      "label": "Contact Us",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108152/auto-site-builder/Tarokh%20Law%2C%20PLLC/image_2.jpg",
+    "imageOpacity": 50
+  },
+  "sections": {
+    "about": {
+      "headline": "About Us",
+      "content": "Tarokh Law, PLLC is a full-service law firm based out of Tampa, Florida. The Firm provides legal and consulting services throughout the Sunshine and Palmetto States. The Firm's founder, Jason M. Tarokh, launched his career in 2004 as a prosecutor, and has since represented and advised large companies, small businesses, banks, lenders, loan servicers, and individuals. Prior to founding Tarokh Law, PLLC, Jason was a partner at a large law firm where he managed, mentored, and trained litigation and trial attorneys. Jason is a member of the South Carolina Bar Association and the Florida Bar Association.",
+      "image": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108152/auto-site-builder/Tarokh%20Law%2C%20PLLC/image_1.jpg",
+      "values": [
+        {
+          "title": "Experienced Advice",
+          "description": "Over 20 years of legal experience serving clients throughout Florida and South Carolina"
+        },
+        {
+          "title": "Passionate Advocacy",
+          "description": "Dedicated representation for large companies, small businesses, banks, and individuals"
+        },
+        {
+          "title": "Creative Solutions",
+          "description": "Full-service legal and consulting services across multiple practice areas"
+        }
+      ]
+    },
+    "services": {
+      "headline": "Practice Areas"
+    },
+    "team": {
+      "headline": "Our Attorneys"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
+    ],
+    "ctaButton": {
+      "label": "Contact Us",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 Tarokh Law, PLLC. All rights reserved.",
+    "socialLinks": {
+      "facebook": null
+    }
+  },
+  "seo": {
+    "title": "Tarokh Law, PLLC | Real Estate | Litigation | Florida | South Carolina",
+    "description": "Tarokh Law, PLLC is a full-service law firm that provides legal and consulting services throughout Florida and South Caroilna."
+  },
+  "theme": "dark",
+  "vibe": "corporate"
+}
